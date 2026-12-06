@@ -1,0 +1,9 @@
+# Segredos: NUNCA commitar
+.env
+
+# Build / IDE
+target/
+.idea/
+*.iml
+.vscode/
+*.log
